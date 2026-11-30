@@ -140,7 +140,7 @@ search:
 ignore_missing:
   - 'decidim.admin.actions.view_deleted_components'
   - 'decidim.admin.components.index.add'
-  - 'decidim.admin.components.title'
+  - 'decidim.admin.components.index.title'
   - 'decidim.admin.exports.notice'
   - 'decidim.admin.titles.menu'
   - 'decidim.admin.tooltips.deleted_component_info'
